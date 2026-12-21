@@ -20,7 +20,6 @@ Clean a raw sales dataset and analyse order distribution, popular products and p
 - Converted `OrderDate` to the Date data type for a consistent format
 - Loaded the cleaned data (1,000 rows) into the model
 
-![Power Query cleaning steps](images/power-query.png)
 
 ## Step 2: DAX Calculations
 
@@ -40,7 +39,6 @@ TotalProfit = SUM('Sales Data'[Profit])
 Total Sale = SUM('Sales Data'[Sales])
 ```
 
-![DAX calculations](images/dax.png)
 
 ## Step 3: Data Visualization
 
@@ -52,7 +50,7 @@ Total Sale = SUM('Sales Data'[Sales])
 | Column Chart | Top 5 products by number of orders |
 | Line Chart | Profit trend over time |
 
-![Dashboard](images/dashboard.png)
+![Dashboard](Screenshot.jpg)
 
 ## Key Insights
 - **East** has the most orders (262, 26.2%), followed by South (255, 25.5%), West (230, 23.0%) and North (229, 22.9%). 24 orders (2.4%) have an unknown region.
